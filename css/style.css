@@ -1,0 +1,331 @@
+/* ==============================start navbar=========================== */
+.container {
+    max-width: 1248px;
+    margin: 0 auto;
+    background: #222831;
+    font-family: 'poppins', sans-serif;
+}
+.container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+    --bs-gutter-x: 0rem;
+    width: 100%;
+    padding-right: 0px;
+    padding-left: 0px;
+
+}
+.nav-link:focus, .nav-link:hover {
+    color: white;
+}
+header nav div ul .nav-link{
+    color: white;
+    font-size: 18px;
+    font-weight: 500;  
+}
+header nav div ul{
+    gap: 48px;
+    padding: 48px 96px;
+}
+header nav div img{
+    padding: 48px 96px; 
+
+}
+header nav{
+    border-bottom: 1px solid #393E46;
+    border-width: 100%;
+}
+
+.navbar {
+    padding: 0px;
+}
+body{
+    background-color: #222831;
+}
+header nav div ul li .nav-link:hover{
+    color: #f7f9f9 !important;
+
+}
+.container, .container-fluid{
+    --bs-gutter-x: 1.5rem;
+}
+
+
+/* ==============================end navbar=========================== */
+
+/* ==============================start hero section=========================== */
+section div .left h1{
+    color: white;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 96px;
+}
+section div .left img{
+    margin-top: 51px;
+}
+section div .left button{
+    background: #00ADB5;
+    border: none;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 10px 32px;
+    border-radius: 24px;
+    cursor: pointer;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 50%);
+    margin-top: 48px;
+    margin-right: 24px;
+    transition: .3s;
+    &:hover{
+        background: #393E46;
+        color: #00ADB5;
+    }
+}
+section div .right img{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 143px;
+    margin-bottom: 73.35px;
+}
+.row {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+}
+
+/* ===============================end hero section=========================== */
+
+/* =============================start About section===========================  */
+main section h2{
+    color: white;
+    font-size: 64px;
+    font-weight: 700;
+    margin-top: 256px;
+    margin-left: 96px;
+}
+
+main section #about{
+    position: relative;
+    margin-bottom: 1px solid #393E46;
+}
+main section p{
+    color: rgba(238, 238, 238,75%);
+    font-size: 18px;
+    font-weight: 100;
+    margin-left: 96px;
+    /* max-width: 389px; */
+
+}
+main section p span{
+    color:#EEEEEE;
+    font-weight: 700;
+}
+main section #ab1{
+    position: absolute;
+    top: 155px;
+    left: 96px;
+}
+main section #ab2{
+    position: absolute;
+    top: 247.14px;
+    left: 444.68px;
+}
+main section #ab3{
+    position: absolute;
+    top: 606px;
+    left: 257px;
+}
+main section .aright{
+    margin-top: 230px;
+    margin-bottom: 69px;
+    max-width: 665.33px;
+}
+main section .aright img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+
+/* =============================end About section===========================  */
+
+/* =============================== start myrecent ===========================  */
+main section .skill{
+    background-image: url('../image/My_recent_bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.myrecent{
+    padding: 96px 0;
+    margin-left: 120px;
+}
+.myrecent h3{
+    color: white;
+    font-size: 64px;
+    font-weight: 700;
+    padding-top: 268px;
+}
+.myrecent button{
+    background: #00ADB5;
+    border: none;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 10px 32px;
+    border-radius: 24px;
+    cursor: pointer;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 50%);
+    margin-right: 16px;
+    transition: .3s;
+    &:hover{
+        background: #393E46;
+        color: #00ADB5;
+    }
+}
+.myrecent img{
+    width: 100%;
+    margin-top: 48px;
+    margin-bottom: 229px;
+}
+
+/* =============================== End myrecent ===========================  */
+/* =============================== start mind ===========================  */
+main section .info{
+    padding: 258px 96px;
+   
+}
+/* #contact .info .left {
+    position: relative;
+} */
+main section .info h3{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 80px;
+}
+#contact div .info .left  #mind {
+     margin-top: 0px;
+     padding-left: 221px;
+}
+/* #contact .container .info .left #m1 {
+    position: absolute;
+    margin-left: 724px;
+    margin-top: 10px;
+    background-color: aqua;
+}
+section div .left #m1 {
+    position: absolute;
+    margin-left: 24px;
+    margin-top: 10px;
+    background-color: aqua;
+}
+#contact div .info .left #m2 {
+    position: absolute;
+    margin-left: 22px;
+}
+#contact div .info .left #m3 {
+    position: absolute;
+    margin-right: 96px;
+} */
+main section .info .right form{
+    max-width: 588px;
+}
+main section .info .right form label{
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 800;
+}
+main section .info .right form input{
+    width: 100%;
+    background: rgba(57, 62, 70, 0.5);
+    border: none;
+    border-radius: 16px;
+    padding: 16px 24px;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+main section .info .right form textarea{
+    width: 100%;
+    background: rgba(57, 62, 70, 0.5);
+    border: none;
+    height: 280px;
+    border-radius: 16px;
+    padding: 16px 24px;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+main section .info .right form button{
+    background: #00ADB5;
+    border: none;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 10px 32px;
+    border-radius: 24px;
+    cursor: pointer;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 50%);
+    margin-right: 24px;
+    margin-bottom: 50px;
+    transition: .3s;
+    &:hover{
+        background: #393E46;
+        color: #00ADB5;
+    }
+}
+main section .info{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #393E46;
+}
+
+/* =============================== End  mind ===========================  */
+/* =============================== start footer ===========================  */
+footer{
+    background: #222831;
+    padding: 48px 0;
+}
+footer .up_wraper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    margin-bottom: 38px;
+}
+footer .up_wraper li{
+    list-style: none;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-size: medium;
+    font-weight: 400;
+}
+footer .up_wraper li i{
+    margin-right: 10px;
+}
+    
+footer .down_wraper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+footer .down_wraper li{
+    list-style: none;
+    color: rgba(238, 238, 238, 75%);
+    font-size: 18px;
+    font-weight: 400;
+    padding: 12px;
+    background-color: #393E46;
+    border-radius: 50px;
+    gap: 16px;
+    
+} 
+footer .down p{
+    color: #EEEEEE;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+
+/* =============================== End  footer ===========================  */

@@ -1,0 +1,264 @@
+@media (min-width: 320px) and (max-width: 576px){
+    .navbar>.container, .navbar>.container-fluid, .navbar>.container-lg, .navbar>.container-md, .navbar>.container-sm, .navbar>.container-xl, .navbar>.container-xxl {
+    justify-content: space-around;
+}
+header nav div ul {
+    gap: 1px;
+    padding: 23px 71px;
+    background: #00ADB5;
+    border-radius:  16px 0px 16px 16px;
+}
+
+
+header nav div ul li {
+    padding-left: 23px;
+}
+    header nav div img {
+    padding: 25px 9px;
+}
+.icon_bg {
+    color:#00ADB5;
+}
+
+    section div .left h1 {
+    font-size: 43px;
+    font-weight: 700;
+    line-height: 61px;
+}
+section div .left button {
+    padding: 8px 25px;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+section div .right img {
+    display: block;
+    margin-top: 60px;
+    margin-bottom: 28.35px;
+}
+main section h2 {
+    font-size: 60px;
+    font-weight: 600;
+    margin-top: 67px;
+    margin-left: 10px;
+}
+main section #ab2 {
+    display: none;
+}
+main section #ab3 {
+    display: none;
+}
+main section p {
+    font-size: 12px;
+    margin-left: 9px;
+    max-width: 373px;
+}
+main section .aright {
+    margin-top: 30px;
+    margin-bottom: 43px;
+}
+.myrecent {
+    margin-left: 5px;
+}
+.myrecent h3 {
+    font-size: 55px;
+    padding-top: 0px;
+}
+.myrecent button {
+    font-weight: 500;
+    padding: 8px 30px;
+    border-radius: 23px;
+    margin-right: 39px;
+}
+.myrecent img {
+    width: 100%;
+    margin-top: 48px;
+    margin-bottom: -7px;
+}
+
+.container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+    --bs-gutter-x: 1.5rem;
+}
+/* ===================================== */
+main section .info {
+    padding: 20px 1px;
+}
+main section .info h3 {
+    font-size: 46px;
+    font-weight: 600;
+    line-height: 61px;
+}
+#contact div .info .left  #mind {
+    margin-top: -31px;
+    padding-left: 57px;
+}
+main section .info .right form input {
+    margin-bottom: 1px;
+}
+main section .info .right form textarea {
+    margin-bottom: 2px;
+}
+footer .up_wraper {
+    gap: 5px;
+    margin-bottom: 38px;
+}
+footer .up_wraper li i {
+    margin-right: 3px;
+}
+footer .down_wraper {
+    gap: 7px;
+}
+
+}
+
+
+
+/* ===================end small device======================== */
+/* ===================Start mid device======================== */
+
+@media (min-width: 577px) and (max-width: 768px){
+    .navbar>.container, .navbar>.container-fluid, .navbar>.container-lg, .navbar>.container-md, .navbar>.container-sm, .navbar>.container-xl, .navbar>.container-xxl {
+    justify-content: space-around;
+}
+header nav div ul {
+    gap: 1px;
+    padding: 23px 71px;
+    background: #00ADB5;
+}
+header nav div ul li {
+    padding-left: 23px;
+}
+    header nav div img {
+    padding: 25px 9px;
+}
+.icon_bg {
+    color:#00ADB5;
+}
+
+    section div .left h1 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 70px;
+}
+section div .left button {
+    padding: 8px 25px;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+section div .right img {
+    display: block;
+    margin-top: 60px;
+    margin-bottom: 43px;
+}
+main section h2 {
+    font-size: 70px;
+    font-weight: 600;
+    margin-top: 67px;
+    margin-left: 10px;
+}
+main section p {
+    font-size: 14px;
+    margin-left: 9px;
+    max-width: 450px;
+}
+main section .aright {
+    margin-top: 30px;
+    margin-bottom: 63px;
+}
+.myrecent {
+    margin-left: 5px;
+}
+.myrecent h3 {
+    font-size: 70px;
+    padding-top: 0px;
+}
+.myrecent button {
+    font-weight: 500;
+    padding: 8px 30px;
+    border-radius: 23px;
+    margin-right: 39px;
+}
+.container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+    --bs-gutter-x: 1.5rem;
+}
+.row {
+   
+    margin-right: calc(-.5 * var(--bs-gutter-x));
+    margin-left: calc(-.5 * var(--bs-gutter-x));
+}
+
+}
+
+
+/* ===================end mid device======================== */
+/* ===================Start medium-high device======================== */
+@media (min-width: 769px) and (max-width: 991px){
+   header nav div img {
+    padding: 25px 9px;
+}
+.icon_bg {
+    color:#00ADB5;
+}
+
+    section div .left h1 {
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 90px;
+    margin-top: 100px;
+}
+section div .left button {
+    padding: 8px 25px;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+section div .right img {
+    display: block;
+    margin-top: 60px;
+    margin-bottom: 43px;
+}
+main section h2 {
+    font-size: 80px;
+    font-weight: 600;
+    margin-top: 67px;
+    margin-left: 10px;
+}
+main section p {
+    font-size: 16px;
+    margin-left: 9px;
+    max-width: 550px;
+}
+main section .aright {
+    margin-top: 30px;
+    margin-bottom: 63px;
+}
+.myrecent {
+    margin-left: 5px;
+}
+.myrecent h3 {
+    font-size: 80px;
+    padding-top: 0px;
+}
+.myrecent button {
+    font-weight: 500;
+    padding: 8px 30px;
+    border-radius: 23px;
+    margin-right: 39px;
+}
+
+
+
+}
+
+/* ===================End medium-high device======================== */
+@media (min-width: 992px) and (max-width: 1199px){
+  main section .info h3 {
+    color: #FFFFFF;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 76px;
+}
+#contact div .info .left  #mind {
+    margin-top: -57px;
+    padding-left: 125px;
+}
+    
+}
